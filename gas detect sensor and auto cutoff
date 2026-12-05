@@ -1,0 +1,29 @@
+ void setup()
+{
+  pinMode(13,OUTPUT);
+  pinMode(8,OUTPUT);
+  Serial.begin(9600);
+}
+void loop() {
+ 
+  int val = analogRead(A3);
+    if(val>400)
+    {
+    digitalWrite(13,HIGH);
+    digitalWrite(8,HIGH);
+    Serial.println(val);
+    delay(40);
+   
+  }
+  else
+  {
+   
+    digitalWrite(13,LOW);
+    digitalWrite(8,LOW);
+    Serial.println("no Smoke");
+    delay(10);
+   
+    }
+ 
+}
+﻿
